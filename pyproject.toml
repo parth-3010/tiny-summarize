@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiny-summarize"
+version = "0.1.0"
+description = "Extractive summarization from scratch: TextRank, TF-IDF, and lead baselines with MMR diversity."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Parth" }]
+keywords = ["summarization", "textrank", "tf-idf", "nlp", "text-processing"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.scripts]
+tiny-summarize = "tiny_summarize.cli:main"
+
+[tool.setuptools]
+packages = ["tiny_summarize"]
